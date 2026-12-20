@@ -4,6 +4,10 @@
 
 This is the public website of **Syme Skyworks**, Malcolm Syme's IT support, snow shoveling, drone services and construction support business in Canmore, Alberta. It is published by GitHub Pages from `main` at https://mcsyme11-byte.github.io/SymeSkyWorks/.
 
+## Start every new chat here
+
+- Also read the CMGitR baseline (mcsyme11-byte/CMGitR): README road plan, CORE-RULES.md, NO-AI-SLOP.md. This repository's own rules win, except that CMGitR's safety, privacy, confidentiality and accuracy rules are the minimum.
+
 ## Standing rules
 
 - **This site is public.** No street address, school, age, PC names or file paths. Contact details are limited to: Malcolm Syme, mcsyme11@gmail.com, +1 (403) 679-1495, and the service areas below.

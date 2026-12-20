@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 2026-12-20 · CMGitR baseline adopted
+
+### Changed
+- Decided Dec 20, 2026: the repository follows the CMGitR baseline (mcsyme11-byte/CMGitR). `CLAUDE.md` gains a "Start every new chat here" section that points to it. This repository's own rules still apply on top.
+
 ## 2026-11-23 · Menu alignment and Back buttons
 
 ### Fixed
