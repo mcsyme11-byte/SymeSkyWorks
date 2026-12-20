@@ -16,7 +16,9 @@ VERSION = "20261123h"
 BASE = "https://mcsyme11-byte.github.io/SymeSkyWorks/"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
-part = lambda n: (SRC / "partials" / n).read_text(encoding="utf-8")
+# Each partial starts with a credit comment; it is dropped here because every built page
+# already carries the credit at the top, so it would only repeat inside the page.
+part = lambda n: re.sub(r"\A<!--.*?-->\n", "", (SRC / "partials" / n).read_text(encoding="utf-8"), count=1, flags=re.S)
 ICONS, HEADER, FOOTER, POPUP, LD = part("icons.svg"), part("header.html"), part("footer.html"), part("popup.html"), part("ld-json.html")
 SERVICES_KEYS = {"drone", "construction", "gallery"}
 
@@ -73,3 +75,8 @@ for p in pages:
                       "</body>", "</html>", ""])
     (ROOT / f"{name}.html").write_text(html, encoding="utf-8")
     print("built", f"{name}.html")
+
+# 404.html is written by hand (GitHub Pages serves it at any path), so only its cache tag is kept current here.
+nf = ROOT / "404.html"
+nf.write_text(re.sub(r"(assets/(?:style\.css|site\.js))\?v=\w+", rf"\1?v={VERSION}", nf.read_text(encoding="utf-8")), encoding="utf-8")
+print("updated cache tag in 404.html")

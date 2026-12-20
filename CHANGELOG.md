@@ -2,6 +2,22 @@
 
 # Changelog
 
+## 2026-12-20 · CMGitR format fixes
+
+### Added
+- `docs/ROADMAP.md` with the open items (outlined patch SVG, trademark check, GitHub social preview, repository description and topics).
+- `docs/PROJECT-NOTES.md` with dated decisions and a declined-ideas list.
+- A credit comment at the top of every file in `src/partials/`. `tools/build.py` drops it when building, because each page already carries the credit.
+
+### Changed
+- README: the tagline and services now list IT support, snow shoveling, landscaping, drone services and construction support, with areas and starting rates from the Pricing page. Removed the false "no build step" claim, the old one-page section list and the emoji. Added the credit line for the code.
+- New README screenshots of the current multi-page site, with the copyright in their file details.
+- Docs use "the developer" in body text, short dates ("Nov 17, 2026") and the dated credit line "© 2026 Malcolm Syme".
+- `tools/build.py` now keeps the cache tag in the hand-written `404.html` current. It was still on `20261117b`.
+
+### Removed
+- The "Most popular" label on the Drone · Full Day price. No booking data backs it.
+
 ## 2026-12-20 · CMGitR baseline adopted
 
 ### Changed
@@ -62,7 +78,7 @@
 - Professional `README.md` with screenshots, `LICENSE` (all rights reserved) and `CLAUDE.md` repo rules.
 
 ### Changed
-- Founding year 2023 confirmed by Malcolm.
+- Founding year 2023 confirmed by the developer.
 
 ## 2026-11-17 · Website v2 and new logo
 

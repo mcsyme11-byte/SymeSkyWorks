@@ -2,11 +2,11 @@
 
 # Syme Skyworks design guide
 
-Syme Skyworks follows the shared "old money" look used across Malcolm Syme's projects (the portfolio, Flight Deck Suite, Hot Mic and NASA Data Projects): navy, brass and cream, serif type, thin brass rules, kept modern.
+Syme Skyworks follows the shared "old money" look used across the developer's projects (the portfolio, Flight Deck Suite, Hot Mic and NASA Data Projects): navy, brass and cream, serif type, thin brass rules, kept modern.
 
 ## Logo
 
-The **Syme Skyworks mission patch** is the main logo (adopted November 17, 2026). Files and size rules are in [`brand/README.md`](../brand/README.md).
+The **Syme Skyworks mission patch** is the main logo (adopted Nov 17, 2026). Files and size rules are in [`brand/README.md`](../brand/README.md).
 
 | Where | Version |
 |---|---|
@@ -79,7 +79,7 @@ Blue (`#2E86C1`) from the old site is retired.
 
 Every page, document and app carries:
 
-> © Malcolm Syme · mcsyme11@gmail.com
+> © 2026 Malcolm Syme · mcsyme11@gmail.com
 > Syme Skyworks™ and the Syme Skyworks mission patch are trademarks of Malcolm Syme.
 
 ## Public-site privacy

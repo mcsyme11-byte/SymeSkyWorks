@@ -1,12 +1,10 @@
-<p align="center">
-  <img src="brand/patch/syme-skyworks-patch.png" width="180" alt="Syme Skyworks mission patch">
-</p>
+<p align="center"><img src="brand/patch/syme-skyworks-patch.png" width="180" alt="Syme Skyworks mission patch"></p>
 
 <h1 align="center">Syme Skyworks</h1>
 
 <p align="center">
   <em>Where the site meets the sky.</em><br>
-  Drone services and construction support · Canmore, Alberta · Est. 2023
+  IT support, snow shoveling, landscaping, drone services and construction support · Canmore, Alberta · Est. 2023
 </p>
 
 <p align="center">
@@ -21,20 +19,17 @@
 
 ## About the business
 
-Syme Skyworks is a locally owned contracting and drone services company in Canmore, Alberta, founded in 2023 and operated by **Malcolm Syme**. It combines two kinds of work:
+Syme Skyworks is a locally owned business in Canmore, Alberta, founded in 2023 and run by **Malcolm Syme**. IT support is its specialty.
 
-| In the air | On the ground |
-|---|---|
-| Drone inspections of structures, rooftops and hard-to-reach areas | General construction labour and site support |
-| Aerial surveys, mapping and construction progress monitoring | Log stripping and yurt builds |
-| Aerial photography and 4K video for real estate, marketing and events | Foundation assistance and power tool work |
-| Flown with a DJI Air 3S, with 2+ years of flight experience | Material runs and on-call help |
+| Service | What it covers | Area | Rate |
+|---|---|---|---|
+| IT support | Computer setup and repairs, Wi-Fi and networks, security, backups, printers, software and phones, for homes and small businesses | Canmore and Banff | About $35 per hour for most jobs; ask for an exact or estimated price |
+| Snow shoveling (Nov to Mar) | Driveways after snowfalls of 2 cm or more | Charles Carey | From $16 per visit, depending on the driveway and client; free quotes |
+| Landscaping (Apr to Oct) | Mowing, weeding and yard cleanup | Charles Carey | Free quotes, priced per property |
+| Drone services | Inspections, aerial surveys and mapping, construction progress monitoring, aerial photos and 4K video, flown with a DJI Air 3S (2+ years of flight experience) | Canmore | From $150 per session or $400 per day |
+| Construction support | General labour and site support, log stripping and yurt builds, foundation help, power tool work, material runs | Canmore | From $25 per hour |
 
-**IT support (our specialty):** computer setup, repairs, Wi-Fi and networks, security, backups, printers, software and phones for homes and small businesses in Canmore and Banff.
-
-**On Charles Carey (seasonal):** snow shoveling in winter (driveways from $16 per visit, after 2 cm+ snowfalls) and landscaping in summer (mowing, weeding, yard cleanup; free quotes), with sign-up and pre-season registration on the site.
-
-Service areas: IT support in Canmore and Banff; drone and construction work across Canmore; snow shoveling and landscaping on Charles Carey.
+All rates are starting rates in Canadian dollars, as listed on the [Pricing page](https://mcsyme11-byte.github.io/SymeSkyWorks/pricing.html).
 
 ## The website
 
@@ -48,25 +43,23 @@ Service areas: IT support in Canmore and Banff; drone and construction work acro
   </tr>
 </table>
 
-**Highlights**
+What the site does:
 
-- **Mission patch logo** in the hero, top bar, footer, favicon and phone home-screen icon, with a simplified version for small sizes.
-- **Shared design** with Malcolm Syme's other projects: navy, brass and cream, Georgia serif type, thin brass rules.
-- **Fast:** no frameworks, no build step and no web fonts; photos load lazily from 720 px thumbnails.
-- **Works everywhere:** one column on phones, two on tablets, three on desktops. Respects "reduce motion" and is fully keyboard-accessible.
-- **Gallery viewer:** select any aerial photo to enlarge it.
-- **Seasonal sign-ups:** snow shoveling and landscaping tabs, a service-area map, a sign-up / pre-registration form, and a pop-up that switches with the season.
-- **Contact form** sent through Formspree, plus direct email and phone links.
-- **Ready to share:** page description, share image, favicons, web app manifest, sitemap and a matching "page not found" page.
-
-**Sections:** Services · Drone Services · Construction Support · Gallery · Pricing · About & Equipment · FAQ · Contact
+- The mission patch is the logo in the home page hero, top bar, footer, favicon and phone home-screen icon, with a simplified mark for small sizes.
+- It uses the developer's shared design: navy, brass and cream, Georgia serif type, thin brass rules.
+- Pages are plain HTML, CSS and JavaScript with no frameworks or web fonts. A small Python script (`tools/build.py`) assembles them from shared parts. Photos load lazily from 720 px thumbnails.
+- Layouts adapt from phone to desktop, respect "reduce motion" and work by keyboard.
+- Any gallery photo opens in a larger viewer.
+- The snow shoveling and landscaping page has a service-area map, a sign-up and pre-season registration form, and a seasonal pop-up (snow from November to March, landscaping from April to October).
+- The contact form is sent through Formspree, next to direct email and phone links.
+- Every page has a description, share image, favicons, a web app manifest and a sitemap entry, and there is a matching "page not found" page.
 
 ## Pages
 
 | Page | What's on it |
 |---|---|
 | `index.html` | Home: hero, IT Support and Snow Shoveling feature cards, all services, photo preview |
-| `it.html` | IT Support (our specialty), about $35 per hour, Canmore and Banff |
+| `it.html` | IT support (the specialty), about $35 per hour, Canmore and Banff |
 | `snow.html` | Snow shoveling and landscaping on Charles Carey: map, sign-up and pre-season form |
 | `drone.html`, `construction.html` | Drone services and construction support |
 | `gallery.html` | Aerial photo gallery with viewer |
@@ -89,7 +82,7 @@ Service areas: IT support in Canmore and Banff; drone and construction work acro
 │   ├── icons/              Favicons and app icons
 │   └── img/                Photos, thumb/ (720 px), web patch, share image
 ├── brand/                  Logo: mission patch, marks, social preview ([brand/README.md](brand/README.md))
-├── docs/                   Design guide, history, screenshots, hand-offs
+├── docs/                   Design guide, history, roadmap, project notes, screenshots, hand-offs
 ├── site.webmanifest, robots.txt, sitemap.xml
 ├── CHANGELOG.md
 └── LICENSE                 Copyright notice (all rights reserved)
@@ -114,8 +107,11 @@ The **Syme Skyworks mission patch** is the main logo. Use the full patch at 64 p
 ## Contact
 
 **Malcolm Syme**, Founder and President
-✉️ [mcsyme11@gmail.com](mailto:mcsyme11@gmail.com) · ☎️ +1 (403) 679-1495
-🌐 [mcsyme11-byte.github.io/SymeSkyWorks](https://mcsyme11-byte.github.io/SymeSkyWorks/)
+[mcsyme11@gmail.com](mailto:mcsyme11@gmail.com) · +1 (403) 679-1495 · [mcsyme11-byte.github.io/SymeSkyWorks](https://mcsyme11-byte.github.io/SymeSkyWorks/)
+
+## Credits
+
+Idea, design, direction and testing by Malcolm Syme. The code is written with Claude, an AI coding assistant.
 
 ---
 
