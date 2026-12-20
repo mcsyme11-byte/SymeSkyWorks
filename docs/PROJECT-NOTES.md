@@ -16,6 +16,7 @@ Dated decisions and declined ideas. The working rules are in [`CLAUDE.md`](../CL
 | 2026-11-23 | The service-area map is a 210 m ring centred on the middle of the Charles Carey loop, with no pin or marker. Its tiles come from OpenStreetMap, because CARTO's tiles now need an API key. |
 | 2026-11-23 | The site is split into pages generated from `src/` by `tools/build.py`, with a Privacy Policy (Alberta PIPA) and Terms of Service. |
 | 2026-12-20 | The repository follows the CMGitR baseline. Its own rules apply on top. |
+| 2026-12-20 | CMGitR confirms three points for this repository: `CLAUDE.md` may name CMGitR in plain text (no link); the confirmed service areas (Canmore and Banff) may be public, never a street address or a home pin; photos may keep credit-only tags (Artist, Copyright) with no GPS, camera or location data. |
 | 2026-12-20 | The "Most popular" label on the Drone · Full Day price was removed, because no booking data backs it. |
 
 ## Declined ideas
