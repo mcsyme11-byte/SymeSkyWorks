@@ -21,7 +21,9 @@ Dated decisions and declined ideas. The working rules are in [`CLAUDE.md`](../CL
 
 ## Declined ideas
 
-None recorded yet.
+| Date | Idea | Decision |
+|---|---|---|
+| 2026-12-20 | GitHub repository topics | Not needed; the description and website link are enough. |
 
 ---
 
